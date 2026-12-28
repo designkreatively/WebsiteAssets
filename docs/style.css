@@ -125,6 +125,8 @@ footer { padding-block: var(--space-8); text-align: center; font-size: 0.85rem; 
   gap: var(--space-4);
 }
 .sa-badge { display: inline-block; line-height: 0; }
+/* bars in the badge = 22px tall, same as .social-link icons */
+.sa-badge img { width: 149px; height: 35.5px; }
 footer > .sa-badge { margin-top: var(--space-4); }
 .social { display: flex; gap: var(--space-4); }
 .social-link {
